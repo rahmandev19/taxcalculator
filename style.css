@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+body {
+    background-color: #000;
+    color: #fff;            
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+form, .calculator-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+input, button {
+    padding: 8px 12px;
+    font-size: 16px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    width: 250px; 
+    box-sizing: border-box;
+}
+h1 {
+    padding: 20px;
+    margin-bottom: 20px;
+    color: #ff4757;
+}
+.wave-title span {
+  display: inline-block;
+  animation: wave 1.2s ease-in-out infinite;
+  animation-delay: calc(var(--i) * 0.08s);
+}
+
+@keyframes wave {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+button {
+    background-color: #ff4757;
+    color: white;
+    cursor: pointer;
+    border: none;
+    font-weight: bold;
+}
+button:hover {
+    background-color: #ff6b81;
+}
+h2 {
+    margin-top: 20px;
+    color: #ff4757; 
+}
+h2.typing {
+  display: inline-block;
+  overflow: hidden;
+  white-space: nowrap;
+  border-right: 0.15em solid #ff4757;
+  width: 0;
+  animation:
+    typing 3.5s steps(40, end) forwards,
+    blink-caret 0.75s step-end infinite;
+}
+
+@keyframes typing {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+@keyframes blink-caret {
+  from, to { border-color: transparent; }
+  50% { border-color: #ff4757; }
+}
